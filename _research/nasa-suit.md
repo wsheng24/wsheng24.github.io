@@ -5,6 +5,7 @@ type: "UW Reality Lab"
 permalink: /research/nasa-suit
 venue: "University of Washington, Computer Science"
 location: "Seattle, WA"
+order: 3
 ---
 
 The [NASA SUITS program](https://microgravityuniversity.jsc.nasa.gov/nasasuits) invites students to design AR interfaces for spacesuits, aligning with NASA's goals for the Artemis mission and the need for advanced technologies to support lunar exploration.
